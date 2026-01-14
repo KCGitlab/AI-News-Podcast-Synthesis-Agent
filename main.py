@@ -15,7 +15,7 @@ st.set_page_config(
 client = OpenAI(api_key=st.secrets.get("OPENAI_API_KEY"))
 
 # ------------------ HEADER ------------------
-st.title("🎙 EchoCast AI – Multimodal and Multilingual Podcast Synthesis for cross industry platforms ")
+st.title("🎙 EchoCast AI – Multimodal and Multilingual Podcast Synthesis Agent for cross industry platforms ")
 st.caption(
     "Accepts Text • PDF • Audio • Video | Processes as Text | Auto-download Output"
 )
